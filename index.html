@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ibrahim Energy Systems | Smart Grid & Infrastructure Engineering</title>
+  <meta name="description" content="Ibrahim Energy Systems delivers smart grids, SCADA automation, renewable energy systems, and GIS-based infrastructure mapping. Founded by Khalilulah Dare Ibrahim.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <!-- Google Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">
+        <span class="logo-icon-svg">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L2 22H22L12 2Z" stroke="#7b2cbf" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M12 8L15 15H9L12 8Z" fill="#7b2cbf"/>
+          </svg>
+        </span>
+        Ibrahim Energy
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+        <span class="material-icons">menu</span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#solutions" class="nav-link">Solutions</a>
+        <a href="#innovations" class="nav-link">Innovations</a>
+        <a href="#calculator" class="nav-link">Carbon Impact</a>
+        <a href="#contact" class="btn btn-primary">Connect Systems</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="hero-badge">INNOVATIVE UTILITY ENGINEERING</span>
+        <h1>Smart Utility Infrastructure</h1>
+        <p class="hero-subtitle">
+          Engineering sustainable smart grids, SCADA automated control systems, and renewable energy harvesters for public and private utility sectors.
+        </p>
+        <div class="hero-actions">
+          <a href="#innovations" class="btn btn-primary">Explore Innovations</a>
+          <a href="#calculator" class="btn btn-secondary">Analyze Carbon Offset</a>
+        </div>
+      </div>
+      <div class="hero-image-box">
+        <!-- Blob: CSS morph animation only, no JS parallax -->
+        <div class="blob-bg"></div>
+
+        <!-- Hero image: JS scroll+mouse parallax -->
+        <img src="assets/images/energy-harvester.png" alt="Ibrahim Energy Systems Smart Grid Controls" class="hero-image hero-parallax-img">
+        
+        <!-- Floating Telemetry Panel: CSS float animation only -->
+        <div class="floating-panel telemetry-panel">
+          <div class="panel-header">
+            <span class="pulse-indicator"></span>
+            <span class="panel-title">SCADA Telemetry</span>
+          </div>
+          <div class="panel-body">
+            <span class="panel-val">482 kV</span>
+            <span class="panel-label">Grid Load Active</span>
+          </div>
+        </div>
+
+        <!-- Floating Efficiency Panel: CSS float animation only -->
+        <div class="floating-panel efficiency-panel">
+          <div class="panel-icon">
+            <span class="material-icons">bolt</span>
+          </div>
+          <div class="panel-data">
+            <span class="panel-val">98.4%</span>
+            <span class="panel-label">Grid Efficiency</span>
+          </div>
+        </div>
+
+        <!-- Top-right decorative dot grid -->
+        <div class="hero-dot-grid"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Highlight Cards Section -->
+  <section class="section highlight-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <p class="section-tagline">Where is smart infrastructure needed?</p>
+        <h2 class="section-title">Supporting Dual-Market Energy Demands</h2>
+      </div>
+      
+      <div class="grid-3 cards-grid">
+        <!-- Card 1 -->
+        <div class="leaf-card">
+          <div class="card-icon">
+            <span class="material-icons">settings_input_component</span>
+          </div>
+          <h3>Grid Automation &amp; SCADA</h3>
+          <p>
+            Deploying remote monitoring on substation grids. Our commissioning increases grid reliability, prevents outages, and automates emergency isolations.
+          </p>
+        </div>
+        <!-- Card 2 -->
+        <div class="leaf-card">
+          <div class="card-icon">
+            <span class="material-icons">wb_sunny</span>
+          </div>
+          <h3>Renewable Energy Systems</h3>
+          <p>
+            Designing off-grid cooling systems, carbon capture simulation setups, and smart solar retrofits to offset carbon footprints under regulatory frameworks.
+          </p>
+        </div>
+        <!-- Card 3 -->
+        <div class="leaf-card">
+          <div class="card-icon">
+            <span class="material-icons">map</span>
+          </div>
+          <h3>GIS Infrastructure Mapping</h3>
+          <p>
+            Using ArcGIS and QGIS tools to coordinate asset mapping for over 120,000 utility locations, improving rural electrification planning and data auditing.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About and Leadership -->
+  <section id="about" class="section about-section bg-light">
+    <div class="container grid-2">
+      <div class="about-text">
+        <span class="section-tagline">TECHNICAL LEADERSHIP</span>
+        <h2 class="section-title">A Decade of Grid Modernization</h2>
+        <p class="lead-text">
+          Founded by Khalilulah Dare Ibrahim, a strategic and technically versatile Energy and Technology Engineer.
+        </p>
+        <p>
+          With over 10 years of experience delivering major energy distribution works across the UK and Nigeria, Ibrahim Energy Systems specializes in integrating thermodynamic modeling, digital asset management, and telemetry control systems. 
+        </p>
+        <p>
+          Holding an MSc in Energy Engineering (Merit) from the University of Hull and a BEng in Electrical/Electronic Engineering (Second Class Upper), Khalilulah is dedicated to helping local grids transition to net-zero carbon operations.
+        </p>
+        <div class="certifications-row">
+          <span class="cert-badge">APM Member</span>
+          <span class="cert-badge">MSc Energy (Hull)</span>
+          <span class="cert-badge">FUT Minna BEng</span>
+        </div>
+      </div>
+      <div class="stats-panel">
+        <div class="stat-box">
+          <span class="stat-number counter-value" data-target="10" data-suffix="+">0</span>
+          <span class="stat-label">Years Utility Experience</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number counter-value" data-target="120000" data-suffix="+">0</span>
+          <span class="stat-label">Utility Assets Mapped</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number counter-value" data-target="100000" data-suffix="+">0</span>
+          <span class="stat-label">Prepaid Meter Rollouts</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number counter-value" data-target="80" data-suffix="%">0</span>
+          <span class="stat-label">Operational Cost Savings</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Innovations -->
+  <section id="innovations" class="section innovations-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tagline">R&amp;D AND PROTOTYPES</span>
+        <h2 class="section-title">Engineering Project Spotlights</h2>
+        <p class="section-desc">From simulation models to hardware assembly, our projects push structural limits.</p>
+      </div>
+
+      <div class="projects-tabs">
+        <div class="tabs-list">
+          <button class="project-tab-btn active" data-proj="harvester">Radiative Cooling Harvester</button>
+          <button class="project-tab-btn" data-proj="drax">Drax Carbon Capture</button>
+          <button class="project-tab-btn" data-proj="gas">Gas Leak Detection</button>
+        </div>
+        
+        <div class="projects-display">
+          <!-- Project 1 -->
+          <div class="project-pane active" id="harvester">
+            <div class="grid-2">
+              <div>
+                <h3>Thermoelectric Radiative Cooling</h3>
+                <p class="lead-text">Simulating night-time cooling to harvest thermal energy from outer space.</p>
+                <p>
+                  This MSc research project designed and simulated a thermoelectric generator system utilizing SolidWorks and nitrogen oxide simulations. Achieving a 6°C temperature differential against ambient air, this prototype successfully demonstrated that alternative electricity can be harvested during complete night-time darkness.
+                </p>
+                <div class="tool-tags">
+                  <span>SolidWorks</span>
+                  <span>Thermoelectric Modeling</span>
+                  <span>Data Sensors</span>
+                </div>
+              </div>
+              <div class="project-spec-card">
+                <h4>System Outputs</h4>
+                <ul>
+                  <li><strong>Temp Differential:</strong> 6°C</li>
+                  <li><strong>Simulation Tools:</strong> SolidWorks, Multisim</li>
+                  <li><strong>Power Output:</strong> Microgrid Compatible</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <!-- Project 2 -->
+          <div class="project-pane" id="drax">
+            <div class="grid-2">
+              <div>
+                <h3>Drax Power Station Retrofit</h3>
+                <p class="lead-text">Modeling carbon capture and hydrogen production for coal-to-clean grid transition.</p>
+                <p>
+                  Using advanced IECM (Integrated Environmental Control Model) software, this project simulated a large-scale carbon capture retrofit and hydrogen generation system. The model delivered a projected 11,000 kilotonnes annual carbon reduction, demonstrating the economic and environmental path to grid compliance.
+                </p>
+                <div class="tool-tags">
+                  <span>IECM Software</span>
+                  <span>Aspen HYSYS</span>
+                  <span>Carbon Scrubbing</span>
+                </div>
+              </div>
+              <div class="project-spec-card">
+                <h4>System Outputs</h4>
+                <ul>
+                  <li><strong>Carbon Reduction:</strong> 11,000 Kilotonnes/yr</li>
+                  <li><strong>Grid Impact:</strong> Coal-to-Hydrogen Retrofit</li>
+                  <li><strong>Software Basis:</strong> IECM, Aspen HYSYS</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <!-- Project 3 -->
+          <div class="project-pane" id="gas">
+            <div class="grid-2">
+              <div>
+                <h3>Telemetry Gas Leak Detection</h3>
+                <p class="lead-text">GSM alert enabled, sensor-based industrial safety monitor.</p>
+                <p>
+                  Designed and assembled a working prototype for industrial gas leak monitoring. The system uses Multisim schemas, GSM modules, LED indicator displays, suction fans, and specialized gas density sensors to trigger immediate safety SMS/telemetry alerts during critical pipe breaches.
+                </p>
+                <div class="tool-tags">
+                  <span>Multisim</span>
+                  <span>GSM Telemetry</span>
+                  <span>Gas Sensors</span>
+                </div>
+              </div>
+              <div class="project-spec-card">
+                <h4>System Outputs</h4>
+                <ul>
+                  <li><strong>Alert Response:</strong> Real-time GSM text/telemetry</li>
+                  <li><strong>Sensors:</strong> High sensitivity electrochemical</li>
+                  <li><strong>Application:</strong> Midstream gas safety</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Carbon Impact Calculator -->
+  <section id="calculator" class="section calc-section bg-light">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tagline">INTERACTIVE METRICS</span>
+        <h2 class="section-title">Estimate Your Grid's Carbon Offset</h2>
+        <p class="section-desc">Based on our Drax retrofitting models, check the carbon savings by upgrading your energy capacity.</p>
+      </div>
+
+      <div class="calc-card">
+        <div class="calc-inputs">
+          <div class="range-group">
+            <label for="capacityRange">Target Clean Energy Capacity (MW): <span id="capacityVal">50</span> MW</label>
+            <input type="range" id="capacityRange" min="10" max="500" value="50" class="slider">
+          </div>
+          <div class="range-group">
+            <label for="hoursRange">Annual Operating Hours: <span id="hoursVal">4000</span> hrs</label>
+            <input type="range" id="hoursRange" min="1000" max="8760" value="4000" step="100" class="slider">
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="result-item">
+            <span class="result-lbl">Annual Carbon Savings</span>
+            <span class="result-val" id="carbonResult">20,000</span>
+            <span class="result-unit">Metric Tonnes CO₂e</span>
+          </div>
+          <div class="result-item">
+            <span class="result-lbl">Equivalent Trees Planted</span>
+            <span class="result-val" id="treesResult">1,000,000</span>
+            <span class="result-unit">Mature Trees over 10 yrs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Tools Grid -->
+  <section class="section tools-grid-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tagline">ENGINEERING TOOLKIT</span>
+        <h2 class="section-title">Systems &amp; Design Tools</h2>
+      </div>
+
+      <div class="grid-3 tools-grid">
+        <div class="tool-card">
+          <span class="material-icons">query_stats</span>
+          <h4>Aspen HYSYS</h4>
+          <p>Process simulation and thermodynamic modeling for chemical plant &amp; hydrogen designs.</p>
+        </div>
+        <div class="tool-card">
+          <span class="material-icons">landscape</span>
+          <h4>PLS-CADD</h4>
+          <p>Power Line Systems Computer-Aided Design and Drafting for transmission line structures.</p>
+        </div>
+        <div class="tool-card">
+          <span class="material-icons">layers</span>
+          <h4>ArcGIS &amp; QGIS</h4>
+          <p>Geographic Information Systems for asset mapping, network tracking, and planning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="section contact-section bg-light">
+    <div class="container mini-container">
+      <div class="section-header text-center">
+        <span class="section-tagline">CONNECT SYSTEMS</span>
+        <h2 class="section-title">Consult our Utility Experts</h2>
+        <p class="section-desc">Submit transmission, grid mapping, or SCADA automation projects for scheduling alignment.</p>
+      </div>
+
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="contactName">Name / Organization</label>
+          <input type="text" id="contactName" class="form-control" required placeholder="e.g. Lancashire Power Grid">
+        </div>
+        <div class="form-group">
+          <label for="contactEmail">Email Address</label>
+          <input type="email" id="contactEmail" class="form-control" required placeholder="name@utility.com">
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Project Outline</label>
+          <textarea id="contactMessage" rows="4" class="form-control" required placeholder="Describe SCADA rollout size, GIS mapping assets, or grid feasibility study requirements..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Establish Telemetry Connection</button>
+      </form>
+
+      <div id="successMsg" class="success-alert hidden">
+        <span class="material-icons">done_all</span>
+        <p>Telemetry connected! Your project outline has been logged. Our engineering leads will respond in 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Robust Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">Ibrahim Energy</a>
+          <p class="footer-desc-text">Modernizing transmission grids, asset databases, and sustainable power simulators across the United Kingdom and Nigeria.</p>
+          <div class="socials-list">
+            <a href="#" aria-label="Projects Log"><span class="material-icons">integration_instructions</span></a>
+            <a href="#" aria-label="Contact"><span class="material-icons">contact_phone</span></a>
+          </div>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Engineering</h4>
+          <ul>
+            <li><a href="#solutions">Smart Grids</a></li>
+            <li><a href="#solutions">SCADA Rollouts</a></li>
+            <li><a href="#solutions">GIS Asset Mapping</a></li>
+            <li><a href="#innovations">R&amp;D Prototypes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Technical Tools</h4>
+          <ul>
+            <li>Aspen HYSYS</li>
+            <li>PLS-CADD</li>
+            <li>ArcGIS / QGIS</li>
+            <li>SolidWorks &amp; Multisim</li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Offices</h4>
+          <p class="contact-info"><span class="material-icons">location_on</span> Morecambe, Lancashire, UK</p>
+          <p class="contact-info"><span class="material-icons">phone</span> +44 7341 157116</p>
+          <p class="contact-info"><span class="material-icons">email</span> engineering@ibrahimenergy.com</p>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ibrahim Energy Systems. Registered Utility Engineering Consultant, UK.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
