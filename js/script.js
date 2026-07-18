@@ -69,21 +69,59 @@ document.addEventListener('DOMContentLoaded', () => {
     calculateOffset();
   }
 
-  // Contact Form Submission Simulation
+  // Contact Form Submission via FormSend API
   const contactForm = document.getElementById('contactForm');
   const successMsg = document.getElementById('successMsg');
+  const submitBtn = contactForm ? contactForm.querySelector('button[type="submit"]') : null;
 
   if (contactForm && successMsg) {
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
 
-      const name = document.getElementById('contactName').value;
-      const email = document.getElementById('contactEmail').value;
+      const name = document.getElementById('contactName').value.trim();
+      const email = document.getElementById('contactEmail').value.trim();
+      const message = document.getElementById('contactMessage').value.trim();
 
-      if (name && email) {
-        contactForm.classList.add('hidden');
-        successMsg.classList.remove('hidden');
-        successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (!name || !email || !message) return;
+
+      // Disable button to prevent double submit
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending…';
+      }
+
+      try {
+        const res = await fetch('https://api.formsend.ezeroandone.io/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            api_key: 'b9d7413105e4eb79804abc65d0cfaad3e5b66f69245031fe72d9d4a5f3f72bb5',
+            name,
+            email,
+            subject: 'New Project Enquiry from Ibrahim Energy Website',
+            message,
+          }),
+        });
+
+        const data = await res.json();
+
+        if (data.success) {
+          contactForm.classList.add('hidden');
+          successMsg.classList.remove('hidden');
+          successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          alert('Submission failed: ' + (data.message || 'Please try again.'));
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Establish Telemetry Connection';
+          }
+        }
+      } catch (err) {
+        alert('Network error. Please check your connection and try again.');
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Establish Telemetry Connection';
+        }
       }
     });
   }
