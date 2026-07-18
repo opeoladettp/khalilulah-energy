@@ -1,0 +1,5 @@
+# Editor settings
+.vscode/
+
+# Kiro snapshots
+.snapshots/
